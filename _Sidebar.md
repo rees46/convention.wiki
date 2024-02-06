@@ -5,6 +5,7 @@
 ### Работа с Github
 - [Основы работы с GitHub](https://github.com/rees46/convention/wiki/Правила-работы-с-GitHub)
 - [Работа с Issues](https://github.com/rees46/convention/wiki/Issues)
+- [Работа с Projects](https://github.com/rees46/convention/wiki/Работа-с-Project)
 - [Работа с Rebase](https://github.com/rees46/convention/wiki/Rebase)
 - [Работа с Pull Requests](https://github.com/rees46/convention/wiki/Pull-requests)
 
