@@ -1,7 +1,7 @@
 ### Для новичков
 - [Общение и взаимодействие в команде](https://github.com/rees46/convention/wiki/Нормы-общения-и-взаимодействия-в-команде)
 - [Требования к окружению](https://github.com/rees46/convention/wiki/Требования-к-окружению)
-- [Начало работы с `Persona`](https://github.com/rees46/convention/wiki/Работа-с-%60Persona%60)
+- [Начало работы с Persona](https://github.com/rees46/convention/wiki/Работа-с-%60Persona%60)
 
 ### Работа с Github
 - [Основы работы с GitHub](https://github.com/rees46/convention/wiki/Правила-работы-с-GitHub)
